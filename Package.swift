@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
                    name: "InAppStorySDK",
-                   url: "https://github.com/inappstory/ios-ias-sdk/releases/download/1.29.9/InAppStorySDK-1.29.9.xcframework.zip",
-                   checksum: "1f89f62883121dc385bfc526aa20052cf513711c80365ec1b3be03a1a19a1bf7"
+                   url: "https://github.com/inappstory/ios-ias-sdk/releases/download/1.29.10/InAppStorySDK-1.29.10.xcframework.zip",
+                   checksum: "efa1ac2dd3d565c376be90cd0d50d5f841cbe7bfc16114e19c76f9267939e705"
                )
     ],
     swiftLanguageVersions: [.v5]
