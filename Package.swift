@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "InAppStorySDK_SwiftUI",
     platforms: [
-        .iOS(.v13)
+        .iOS("15.0")
     ],
     products: [
         .library(name: "InAppStorySDK_SwiftUI", targets: ["InAppStorySDK_SwiftUI"])
@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
                    name: "InAppStorySDK_SwiftUI",
-                   url: "https://github.com/inappstory/ios-ias-sdk/releases/download/1.29.10-SwiftUI/InAppStorySDK_SwiftUI-1.29.10.xcframework.zip",
-                   checksum: "96d69bca74ef8bd7cfd6f12ecff8c60f38dc924e00a302f23260a6813d7dd7c7"
+                   url: "https://github.com/inappstory/ios-ias-sdk/releases/download/1.29.11-SwiftUI/InAppStorySDK_SwiftUI-1.29.11.xcframework.zip",
+                   checksum: "1bff4ca35f0ecf546044f26c7fbf815a828892e4308d89610b4668fd0290f419"
                )
     ],
     swiftLanguageVersions: [.v5]
